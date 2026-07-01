@@ -1,0 +1,83 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jua Kali Connect</title>
+<!doctype html>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="logo">
+  <div class="logo-emblem">
+    <img src="C:\Users\AMANI\OneDrive\MyProjects\Jua-Kali-Connect-main\images\emblem.png" alt="Jua Kali emblem" class="emblem">
+  </div>
+
+  <div class="logo-text">
+    <span class="main">JUA KALI</span><br>
+    <span class="sub">CONNECT</span>
+  </div>
+</div>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="artisans.html">Find Artisan</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div class="buttons">
+        <a href="login.html" class="btn-ghost">Login</a>
+        <a href="register-artisan.html" class="btn-primary">Join as Artisan</a>
+      </div>
+    </header>
+
+    <!--Authentication Section-->
+    <section class="auth-section">
+        <div class="auth-card">
+            <h1>Welcome Back</h1>
+            <p class="auth-subtext">Sign in to continue house hunting - or manage your listings</p>
+
+            <form id="login-form" class="auth-form">
+
+                <label for="login-email">Email address</label>
+                <input type="email" id="login-email" name="email" placeholder="Enter your email" required>
+                <label for="login-password">Password</label>
+                <input type="password" id="login-password" name="password" placeholder="Enter your password" required>
+
+                <!--Space for JS-driven error messages -->
+                <p class="form-error" id="login-error"></p>
+                <a href="#" class="forgot-password">Forgot Password?</a>
+
+                <button type="submit" class="btn-primary">Sign In</button>
+            </form>
+
+            <p class="auth-switch">Don't have an account? <a href="register.html">Create one</a></p>
+        </div>
+    </section>
+
+   <!-- FOOTER -->
+    <footer>
+      <div class="footer-logo">Jua Kali Connect</div>
+      <ul class="footer-links">
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="register-artisan.html">Join as Artisan</a></li>
+      </ul>
+      <p>© 2026 Jua Kali Connect. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
